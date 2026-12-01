@@ -1,4 +1,4 @@
-# Jaed Nakpil
+# Dale Larioza
 
 Senior AI Engineer based in the Philippines. I build production AI systems - GenAI applications, RAG pipelines, and autonomous coding agents.
 
@@ -35,7 +35,7 @@ Python · TypeScript · Next.js · FastAPI · Go · .NET · SQLite · PostgreSQL
 
 ### Education
 
-Bachelor's in Computer Science — National University of Singapore (2011–2015)
+Bachelor's in Computer Science — Holy Angel University, Philippines (2011–2015)
 
 ---
 
