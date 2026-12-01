@@ -39,4 +39,4 @@ Bachelor's in Computer Science — Holy Angel University, Philippines (2011–20
 
 ---
 
-**[Portfolio](https://ai-pro017.github.io)** · [LinkedIn](https://linkedin.com/in/jaed-nakpil-38226240a)
+**[Portfolio](https://ai-pro017.github.io)** · [LinkedIn](https://linkedin.com/in/dale-larioza)
